@@ -1,4 +1,4 @@
-**Github project page** - [https://github.com/users/nitheeshkl/projects/3/views/1](https://github.com/users/nitheeshkl/projects/3/views/1)
+**Github project page** - [https://github.com/orgs/kln-cmu-mscv/projects/1/views/1](https://github.com/orgs/kln-cmu-mscv/projects/1/views/1)
 
 -----
 
@@ -49,6 +49,5 @@ Please follow the below guidelines to place your files appropriate in the repo
 
 1. `docs` - all forms of documentation go into this directory. Follow appropriate sub-directories.
    * proposal - project proposal docs
-2. `baselines` - all baseline implementation are placed under this directory. Each baseline implementation must have its own sub-directory.
-3. `s2arid` - all source code for s2arid implementation must be placed under this directory, following the appropriate sub-directory hierarchy.
-4. `tests` - all testing and evaluation code must be placed under this directory.
+2. `src` - all source code for s2arid implementation must be placed under this directory, following the appropriate sub-directory hierarchy.
+3. `tests` - all testing and evaluation code must be placed under this directory.
