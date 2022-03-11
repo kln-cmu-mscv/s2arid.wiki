@@ -11,3 +11,8 @@ Please follow the below guidelines for project development.
 1. Create a new draft on the project page to request any new features.
 2. Create a new issue to report any new bugs. 
 3. Please select appropriate tags for new feature requests or reported bugs
+
+### Developer Workflow
+
+1. Create a new branch to work on any new feature / bug.
+   * for features, create a new branch under `refs/heads/features/` along with the specific issue tag. For example, to work on a new feature captured in __"#1 Random video in-painting pretext task"__, create a new branch named `features/[#1]-video-in-painting`.
