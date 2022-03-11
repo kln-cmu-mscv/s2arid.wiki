@@ -17,7 +17,7 @@ Please follow the below guidelines for project development.
 1. Create a new branch to work on any new feature / bug.
    * for features, create a new branch under `refs/heads/features/` along with the specific issue tag. For example, to work on a new feature captured in __"#1 Random video in-painting pretext task"__, create a new branch named `features/[#1]-video-in-painting`.
    * for bugs, create a new branch under `refs/heads/bugs/` along with the specific issue tag. For example, to work on bug captured in __"#10 fix memory corruption in video in-painting"__, create a new branch named `bugs/[#10]-fix-memory-corruption-in-video-in-painting`.
-    ```bash
+    ```
     git checkout master
     git pull
     git push origin HEAD:refs/features/[#1]-video-in-painting
