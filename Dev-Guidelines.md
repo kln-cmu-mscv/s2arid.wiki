@@ -25,6 +25,14 @@ Please follow the below guidelines for project development.
     git checkout -b 1-video-in-painting origin/1-video-in-painting
     ```
 2. Every commit should be linked to a github issue to allow correct tracking. Follow the commit message template as below.
+    * Template
+    ```
+    [issue#][type] Title
+
+    Body
+    ```
+    where `type` is one of `bugfix | feature | docs` that corresponds to the issue type.
+    * Example
     ```
     [#10][bugfix] Fix memory corruption in video in-painting
 
