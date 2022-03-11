@@ -41,3 +41,4 @@ Please follow the below guidelines for project development.
     This patch fixes this issue by clearing the image buffer before processing each 
     image frame.
     ``` 
+3. Create a pull-request to merge your branch into master, and assign appropriate reviewers to it. The pull-requests will be reviewed and merged into master after approval by the maintainers. 
