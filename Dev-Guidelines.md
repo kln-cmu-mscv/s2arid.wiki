@@ -41,4 +41,14 @@ Please follow the below guidelines for project development.
     This patch fixes this issue by clearing the image buffer before processing each 
     image frame.
     ``` 
-3. Create a pull-request to merge your branch into master, and assign appropriate reviewers to it. The pull-requests will be reviewed and merged into master after approval by the maintainers. 
+3. Create a pull-request to merge your branch into master, and assign appropriate reviewers to it. The pull-requests will be reviewed and merged into master after approval by the maintainers.
+
+### Repo structure & file organization
+
+Please follow the below guidelines to place your files appropriate in the repo
+
+1. `docs` - all forms of documentation go into this directory. Follow appropriate sub-directories.
+   * proposal - project proposal docs
+2. `baselines` - all baseline implementation are placed under this directory. Each baseline implementation must have its own sub-directory.
+3. `s2arid` - all source code for s2arid implementation must be placed under this directory, following the appropriate sub-directory hierarchy.
+4. `tests` - all testing and evaluation code must be placed under this directory.
