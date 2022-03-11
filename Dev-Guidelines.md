@@ -24,3 +24,12 @@ Please follow the below guidelines for project development.
     git push origin HEAD:refs/features/1-video-in-painting
     git checkout -b 1-video-in-painting origin/1-video-in-painting
     ```
+2. Every commit should be linked to a github issue to allow correct tracking. Follow the commit message template as below.
+    ```
+    [#10][bugfix] Fix memory corruption in video in-painting
+
+    Existing implementation for video in-painting did not take care of the image 
+    buffer after creation resulting in memory corruption when creating the next buffer.
+    This patch fixes this issue by clearing the image buffer before processing each 
+    image frame.
+    ``` 
